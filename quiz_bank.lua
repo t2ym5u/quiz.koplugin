@@ -113,7 +113,7 @@ function QuizBank.loadLua(path)
     local ok, data = pcall(chunk)
     if not ok or type(data) ~= "table" then return nil end
     -- Verify it is a category-keyed dict (not a flat array)
-    for k, v in pairs(data) do
+    for k, v in pairs(data) do -- luacheck: ignore 512 (looks at one entry)
         if type(k) ~= "string" or type(v) ~= "table" then return nil end
         break
     end
