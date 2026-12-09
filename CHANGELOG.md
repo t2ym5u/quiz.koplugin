@@ -6,6 +6,13 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.6.13] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.26.0: countdowns and timers measure fractions of a
+  second (a round ends on time), and in the board zoom several short drags
+  add up.
+
 ## [1.6.12] - 2026-12-09
 
 ### Changed
