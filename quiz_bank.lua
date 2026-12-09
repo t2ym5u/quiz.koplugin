@@ -92,11 +92,23 @@ function QuizBank.sources(docs, dir, lang)
 end
 
 -- A category-keyed dict {category = {question, ...}, ...}, or nil.
+-- The file (it can be the player's own, in KOReader's folder) runs with
+-- nothing in reach -- no os, io, require... -- so it can only return data;
+-- a precompiled file is refused. Lua 5.1/LuaJIT: setfenv; Lua 5.2+ (the
+-- specs): the env argument of loadfile.
 function QuizBank.loadLua(path)
-    local f = io.open(path, "r")
+    local f = io.open(path, "rb")
     if not f then return nil end
+    local head = f:read(1)
     f:close()
-    local chunk = loadfile(path)
+    if head == "\27" then return nil end
+    local chunk
+    if setfenv then
+        chunk = loadfile(path)
+        if chunk then setfenv(chunk, {}) end
+    else
+        chunk = loadfile(path, "t", {})
+    end
     if not chunk then return nil end
     local ok, data = pcall(chunk)
     if not ok or type(data) ~= "table" then return nil end

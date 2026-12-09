@@ -27,6 +27,7 @@ local TextWidget      = require("ui/widget/textwidget")
 local UIManager       = require("ui/uimanager")
 local VerticalGroup   = require("ui/widget/verticalgroup")
 local VerticalSpan    = require("ui/widget/verticalspan")
+local Widget          = require("ui/widget/widget")
 local _               = require("i18n")
 local T               = require("ffi/util").template
 
@@ -34,6 +35,7 @@ local MenuHelper = require("menu_helper")
 local Party      = require("party")
 local QuizBank   = require("quiz_bank")
 local ScreenBase = require("screen_base")
+local Timer      = require("timer")
 
 local function lrequire(name)
     local key = _dir .. name
@@ -79,6 +81,32 @@ end
 -- A paragraph wrapped to `width`, centred.
 local function wrapText(text, face, width)
     return TextBoxWidget:new{ text = text, face = face, width = width, alignment = "center" }
+end
+
+-- ---------------------------------------------------------------------------
+-- TimerBox -- the countdown text, centred in a box of fixed width that
+-- remembers where it was painted: a tick repaints and refreshes this box
+-- alone (ScreenBase:repaintPart), not the whole screen.
+-- ---------------------------------------------------------------------------
+
+local TimerBox = Widget:extend{ width = nil, text_widget = nil }
+
+function TimerBox:getSize()
+    return Geom:new{ w = self.width, h = self.text_widget:getSize().h }
+end
+
+function TimerBox:setText(text)
+    self.text_widget:setText(text)
+end
+
+function TimerBox:paintTo(bb, x, y)
+    local sz = self.text_widget:getSize()
+    self.dimen = Geom:new{ x = x, y = y, w = self.width, h = sz.h }
+    self.text_widget:paintTo(bb, x + math.floor((self.width - sz.w) / 2), y)
+end
+
+function TimerBox:free()
+    self.text_widget:free()
 end
 
 local DEFAULT_DURATION = 0    -- seconds to think before reveal (0 = no timer)
@@ -231,10 +259,16 @@ end
 -- Timer (optional reflection countdown during "question" phase)
 -- ---------------------------------------------------------------------------
 
+-- The time left is read from a game-common Timer at each tick, not counted
+-- down one tick at a time: a slow repaint no longer lengthens the turn, and
+-- the Timer stops while the reader sleeps (ScreenBase:onSuspend).
 function DoubleScreen:_startCountdown()
+    self:_stopCountdown()
     if self.duration <= 0 then return end
-    self:cancelScheduled()
-    self._tick_gen = (self._tick_gen or 0) + 1
+    self.time_remaining = self.duration
+    self._clock_total   = self.duration
+    self._clock         = Timer:new()
+    self._clock:start()
     local gen = self._tick_gen
     self:schedule(1, function() self:_onTick(gen) end)
 end
@@ -242,26 +276,42 @@ end
 function DoubleScreen:_stopCountdown()
     self._tick_gen = (self._tick_gen or 0) + 1
     self:cancelScheduled()
+    if self._clock then
+        self.time_remaining = self:_secondsLeft()
+        self._clock:stop()
+        self._clock = nil
+    end
 end
 
+-- Whole seconds left.
+function DoubleScreen:_secondsLeft()
+    if not self._clock then return self.time_remaining end
+    return math.max(0, self._clock_total - math.floor(self._clock:getElapsed()))
+end
+
+-- Once a second: only the timer box is repainted, and only when its text
+-- changes. Time up reveals the answer (a full repaint).
 function DoubleScreen:_onTick(gen)
     if gen ~= self._tick_gen then return end
-    self.time_remaining = math.max(0, self.time_remaining - 1)
-    if self.timer_widget then
-        self.timer_widget:setText(self:_timerText())
-        UIManager:setDirty(self, function() return "fast", self.dimen end)
-    end
-    if self.time_remaining <= 0 then
+    local left = self:_secondsLeft()
+    local changed = left ~= self.time_remaining
+    self.time_remaining = left
+    if left <= 0 then
         self:onReveal()
-    else
-        self:schedule(1, function() self:_onTick(gen) end)
+        return
     end
+    if changed and self.timer_widget then
+        self.timer_widget:setText(self:_timerText())
+        self:repaintPart(self.timer_widget)
+    end
+    self:schedule(1, function() self:_onTick(gen) end)
 end
 
 function DoubleScreen:_timerText()
     if self.duration <= 0 then return "" end
-    local m = math.floor(self.time_remaining / 60)
-    local s = self.time_remaining % 60
+    local left = self:_secondsLeft()
+    local m = math.floor(left / 60)
+    local s = left % 60
     return string.format("%d:%02d", m, s)
 end
 
@@ -288,9 +338,9 @@ function DoubleScreen:onStartTurn()
     self:_drawQuestion()
     self.time_remaining  = self.duration
     self.phase           = "question"
+    self:_startCountdown()
     self:saveGame()
     self:_redraw()
-    self:_startCountdown()
 end
 
 function DoubleScreen:onReveal()
@@ -605,9 +655,12 @@ function DoubleScreen:_buildPlayLayout()
     local content = VerticalGroup:new{ align = "center" }
     self.timer_widget = nil
     if self.phase == "question" and self.duration > 0 then
-        self.timer_widget = TextWidget:new{
-            text = self:_timerText(),
-            face = pxFace(short * 0.1),
+        self.timer_widget = TimerBox:new{
+            width       = bw,
+            text_widget = TextWidget:new{
+                text = self:_timerText(),
+                face = pxFace(short * 0.1),
+            },
         }
         content[#content + 1] = self.timer_widget
         content[#content + 1] = VerticalSpan:new{ width = vs }

@@ -6,6 +6,25 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.6.10] - 2026-12-09
+
+### Fixed
+- The question countdown (Quiz and Double or nothing) refreshes only its own
+  box each second instead of the whole screen: less ghosting and less work
+  on the reader.
+- The countdown reads the clock instead of counting ticks: a slow repaint no
+  longer gives more time to answer, and the time the reader sleeps no longer
+  counts.
+- A custom question bank (`quiz_questions_<lang>.lua` in KOReader's folder)
+  now runs with nothing in reach: it can only return questions, not touch
+  files or run other code. A precompiled bank is refused.
+
+### Changed
+- Picks up game-common 1.23.0: timers and play time stop while the reader
+  sleeps, and a saved game that can no longer be read offers to start a new
+  one instead of keeping the game from opening.
+
+
 ## [1.6.9] - 2026-12-09
 
 ### Changed
