@@ -6,6 +6,14 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.6.11] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.24.0: a shared Display setting in the menu (larger
+  text, thicker grid lines, landscape controls on the left; one choice for
+  every game), and the Records screen and Daily Challenge solves where the
+  game reports them.
+
 ## [1.6.10] - 2026-12-09
 
 ### Fixed
