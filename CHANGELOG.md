@@ -6,6 +6,22 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.6.12] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Content: questions about trademarked or copyrighted characters, works and
+  brands are gone from both languages (cartoon and film characters, comics
+  such as Tintin and Asterix, Harry Potter, James Bond, Star Wars, films
+  still in copyright, video games and consoles, branded board games and
+  toys, and companies or brands as answers). Quiz: 106 French and 3 English
+  questions dropped, 90 French and 15 English replaced in place (computing,
+  games and toys), a few reworded to drop a brand. Double or nothing: the
+  Film & TV category now covers cinema history and craft, and the comics
+  questions became myth and general-knowledge ones (still 600 per language).
+  Question picks for a given seed may differ from before.
+
 ## [1.6.11] - 2026-12-09
 
 ### Changed

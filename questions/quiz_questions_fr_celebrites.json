@@ -282,12 +282,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quelle chanteuse et actrice américaine a joué Marilyn dans 'Certains l'aiment chaud' ?",
-    "answer": "Marilyn Monroe",
-    "category": "Personnages célèbres",
-    "difficulty": "facile"
-  },
-  {
     "question": "Quel roi macédonien fut le père d'Alexandre le Grand ?",
     "answer": "Philippe II de Macédoine",
     "category": "Personnages célèbres",
@@ -348,12 +342,6 @@
     "difficulty": "facile"
   },
   {
-    "question": "Quelle actrice française a incarné 'La Môme' Édith Piaf au cinéma ?",
-    "answer": "Marion Cotillard",
-    "category": "Personnages célèbres",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel chef d'orchestre et compositeur autrichien a écrit 'La Flûte enchantée' ?",
     "answer": "Wolfgang Amadeus Mozart",
     "category": "Personnages célèbres",
@@ -368,12 +356,6 @@
   {
     "question": "Quelle reine d'Égypte antique fut l'épouse du pharaon Akhenaton ?",
     "answer": "Néfertiti",
-    "category": "Personnages célèbres",
-    "difficulty": "difficile"
-  },
-  {
-    "question": "Quel entrepreneur américain a cofondé Apple avec Steve Jobs et Ronald Wayne ?",
-    "answer": "Steve Wozniak",
     "category": "Personnages célèbres",
     "difficulty": "difficile"
   },
@@ -510,7 +492,7 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel inventeur serbo-américain a donné son nom à une unité de champ magnétique et à une marque de voitures électriques ?",
+    "question": "Quel inventeur serbo-américain a donné son nom à l'unité de mesure du champ magnétique ?",
     "answer": "Nikola Tesla",
     "category": "Personnages célèbres",
     "difficulty": "facile"
@@ -538,12 +520,6 @@
     "answer": "George Mallory",
     "category": "Personnages célèbres",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quel homme d'affaires sud-africain a fondé SpaceX et dirige Tesla ?",
-    "answer": "Elon Musk",
-    "category": "Personnages célèbres",
-    "difficulty": "facile"
   },
   {
     "question": "Quelle poétesse et militante afro-américaine a récité un poème lors de l'investiture de Joe Biden en 2021 ?",
@@ -582,7 +558,7 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quelle couturière française a créé la petite robe noire et le parfum Chanel N°5 ?",
+    "question": "Quelle couturière française a créé la petite robe noire et un célèbre parfum numéroté 5 ?",
     "answer": "Coco Chanel",
     "category": "Personnages célèbres",
     "difficulty": "moyen"

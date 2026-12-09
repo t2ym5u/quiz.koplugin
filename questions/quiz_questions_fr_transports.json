@@ -24,18 +24,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel constructeur automobile suédois est réputé pour ses innovations en matière de sécurité, dont la ceinture à trois points ?",
-    "answer": "Volvo",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle compagnie aérienne low-cost irlandaise est connue pour ses tarifs très bas en Europe ?",
-    "answer": "Ryanair",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
     "question": "Quel est le nom du canal reliant l'océan Atlantique à l'océan Pacifique en Amérique centrale ?",
     "answer": "Le canal de Panama",
     "category": "Transports",
@@ -66,24 +54,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quel est le nom de la première voiture hybride produite en série à grande échelle, lancée en 1997 ?",
-    "answer": "Toyota Prius",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle marque italienne fabrique historiquement la Fiat 500 ?",
-    "answer": "Fiat",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quel ingénieur a fondé Citroën et introduit la traction avant en série avec la Traction Avant en 1934 ?",
-    "answer": "André Citroën",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel pays a inventé le premier vélo à chaîne et pédalier moderne à la fin du XIXe siècle ?",
     "answer": "L'Angleterre",
     "category": "Transports",
@@ -94,18 +64,6 @@
     "answer": "Rudolf Diesel",
     "category": "Transports",
     "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle marque française de voitures a pour logo un losange ?",
-    "answer": "Renault",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quel est le nom de la compagnie qui exploite les vols spatiaux habités privés Falcon 9 et Crew Dragon ?",
-    "answer": "SpaceX",
-    "category": "Transports",
-    "difficulty": "facile"
   },
   {
     "question": "Quel navire explorateur français commandé par Jacques Cartier découvrit le Canada au XVIe siècle ?",
@@ -130,12 +88,6 @@
     "answer": "Le phare de la pointe Saint-Mathieu",
     "category": "Transports",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quelle entreprise construit le train à grande vitesse français, le TGV ?",
-    "answer": "Alstom",
-    "category": "Transports",
-    "difficulty": "moyen"
   },
   {
     "question": "Quel pays a construit le Shinkansen, célèbre train à grande vitesse lancé en 1964 ?",
@@ -210,12 +162,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel entrepreneur a fondé SpaceX en 2002 ?",
-    "answer": "Elon Musk",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
     "question": "Quel ingénieur français a construit la Tour Eiffel, aussi actif dans les structures métalliques de ponts ferroviaires ?",
     "answer": "Gustave Eiffel",
     "category": "Transports",
@@ -256,12 +202,6 @@
     "answer": "Le frein à air comprimé",
     "category": "Transports",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quelle entreprise américaine fabrique le Boeing 747, surnommé « Jumbo Jet » ?",
-    "answer": "Boeing",
-    "category": "Transports",
-    "difficulty": "facile"
   },
   {
     "question": "Quel avion supersonique franco-britannique a cessé de voler en 2003 ?",
@@ -318,24 +258,6 @@
     "difficulty": "facile"
   },
   {
-    "question": "Quelle compagnie aérienne française est la compagnie nationale du pays ?",
-    "answer": "Air France",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quelle entreprise italienne fabrique le scooter emblématique Vespa ?",
-    "answer": "Piaggio",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle compagnie ferroviaire nationale française exploite le réseau TGV et TER ?",
-    "answer": "SNCF",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
     "question": "Dans quel pays a été détruit l'Antonov An-225 en 2022, lors du conflit armé ?",
     "answer": "L'Ukraine",
     "category": "Transports",
@@ -362,12 +284,6 @@
   {
     "question": "Quel est le nom du dispositif de sécurité obligatoire à bord des voitures depuis les années 1970, retenant les occupants en cas de choc ?",
     "answer": "La ceinture de sécurité",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quelle marque de voiture est associée à la Coccinelle, modèle produit pendant plus de 65 ans ?",
-    "answer": "Volkswagen",
     "category": "Transports",
     "difficulty": "facile"
   },
@@ -432,12 +348,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quelle entreprise fabrique historiquement les célèbres motos italiennes Ducati ?",
-    "answer": "Ducati",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
     "question": "Quelle est la ville de départ historique de l'Orient-Express, célèbre train de luxe européen ?",
     "answer": "Paris",
     "category": "Transports",
@@ -448,12 +358,6 @@
     "answer": "Hartsfield-Jackson",
     "category": "Transports",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quel est le nom du service de transport ferroviaire à grande vitesse reliant Paris à Londres via l'Eurotunnel ?",
-    "answer": "Eurostar",
-    "category": "Transports",
-    "difficulty": "facile"
   },
   {
     "question": "Quel est le nom du système de transport ferroviaire suspendu unique au monde, exploité à Wuppertal en Allemagne ?",
@@ -468,18 +372,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quel est le nom de la voiture présidentielle française historique fabriquée par Citroën, utilisée pour les cortèges officiels ?",
-    "answer": "La DS",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle marque de motos américaine est connue pour ses gros cylindres et son style « custom » ?",
-    "answer": "Harley-Davidson",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
     "question": "Quel inventeur écossais a mis au point le premier pneumatique gonflable pratique en 1888 ?",
     "answer": "John Boyd Dunlop",
     "category": "Transports",
@@ -490,12 +382,6 @@
     "answer": "Intercités de nuit",
     "category": "Transports",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quel est le nom de la voiture électrique la plus vendue au monde en 2023 ?",
-    "answer": "La Tesla Model Y",
-    "category": "Transports",
-    "difficulty": "moyen"
   },
   {
     "question": "Quel est le nom du navire porte-hélicoptères et d'assaut amphibie de la marine française, du type Mistral ?",
@@ -566,30 +452,6 @@
   {
     "question": "Quel ingénieur allemand est considéré comme le pionnier du vol plané avec des ailes fixes à la fin du XIXe siècle ?",
     "answer": "Otto Lilienthal",
-    "category": "Transports",
-    "difficulty": "difficile"
-  },
-  {
-    "question": "Quelle marque de voitures italienne a pour emblème un cheval cabré noir ?",
-    "answer": "Ferrari",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quel est le nom du célèbre avion long-courrier américain à quatre moteurs surnommé « Reine des airs », utilisé de 1970 à aujourd'hui pour le fret ?",
-    "answer": "Le Boeing 747",
-    "category": "Transports",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quel constructeur aéronautique européen fabrique l'A380, le plus grand avion de ligne commercial ?",
-    "answer": "Airbus",
-    "category": "Transports",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quel est le nom du premier avion de ligne entièrement construit en matériaux composites, lancé par Boeing en 2011 ?",
-    "answer": "Le Boeing 787 Dreamliner",
     "category": "Transports",
     "difficulty": "difficile"
   },

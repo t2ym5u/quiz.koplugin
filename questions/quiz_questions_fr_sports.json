@@ -21,7 +21,7 @@
   {"question": "Quelle équipe a remporté le plus grand nombre de Ligues des champions de football ?", "answer": "Real Madrid", "category": "Sports", "difficulty": "moyen"},
   {"question": "Quel est le nom du stade mythique du club de football de Barcelone ?", "answer": "Camp Nou", "category": "Sports", "difficulty": "difficile"},
   {"question": "Combien de temps dure une mi-temps au football ?", "answer": "45 minutes", "category": "Sports", "difficulty": "facile"},
-  {"question": "Quel pilote finlandais a été champion du monde de Formule 1 en 2007 avec Ferrari ?", "answer": "Kimi Räikkönen", "category": "Sports", "difficulty": "difficile"},
+  {"question": "Quel pilote finlandais a été champion du monde de Formule 1 en 2007 ?", "answer": "Kimi Räikkönen", "category": "Sports", "difficulty": "difficile"},
   {"question": "Dans quel sport d'hiver descend-on une piste sur une luge à une place, sur le ventre ?", "answer": "Skeleton", "category": "Sports", "difficulty": "difficile"},
   {"question": "Quelle joueuse de tennis américaine a remporté 23 titres du Grand Chelem en simple ?", "answer": "Serena Williams", "category": "Sports", "difficulty": "moyen"},
   {"question": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?", "answer": "6", "category": "Sports", "difficulty": "moyen"},

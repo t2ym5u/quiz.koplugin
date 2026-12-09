@@ -90,18 +90,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel réalisateur américain a créé les films Jurassic Park et E.T. ?",
-    "answer": "Steven Spielberg",
-    "category": "Arts & Culture",
-    "difficulty": "facile"
-  },
-  {
-    "question": "Quelle actrice française a joué le rôle d'Amélie Poulain ?",
-    "answer": "Audrey Tautou",
-    "category": "Arts & Culture",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel peintre est célèbre pour ses tableaux de tournesols ?",
     "answer": "Vincent van Gogh",
     "category": "Arts & Culture",
@@ -186,22 +174,10 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel écrivain français a écrit Le Petit Prince ?",
-    "answer": "Antoine de Saint-Exupéry",
-    "category": "Arts & Culture",
-    "difficulty": "facile"
-  },
-  {
     "question": "Dans quel jardin Claude Monet a-t-il peint ses fameux nymphéas ?",
     "answer": "Giverny",
     "category": "Arts & Culture",
     "difficulty": "moyen"
-  },
-  {
-    "question": "Quel acteur français a incarné D'Artagnan dans plusieurs adaptations des Trois Mousquetaires au cinéma ?",
-    "answer": "Gérard Barray",
-    "category": "Arts & Culture",
-    "difficulty": "difficile"
   },
   {
     "question": "Quel écrivain a créé Les Trois Mousquetaires ?",
@@ -288,12 +264,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel romancier a créé l'espion James Bond dans ses livres ?",
-    "answer": "Ian Fleming",
-    "category": "Arts & Culture",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel écrivain russe a écrit Crime et Châtiment ?",
     "answer": "Fiodor Dostoïevski",
     "category": "Arts & Culture",
@@ -360,12 +330,6 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel acteur incarne Don Vito Corleone dans Le Parrain ?",
-    "answer": "Marlon Brando",
-    "category": "Arts & Culture",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel peintre français est associé au mouvement du pointillisme avec Georges Seurat ?",
     "answer": "Paul Signac",
     "category": "Arts & Culture",
@@ -382,12 +346,6 @@
     "answer": "Guy de Maupassant",
     "category": "Arts & Culture",
     "difficulty": "moyen"
-  },
-  {
-    "question": "Quel réalisateur suédois a réalisé Le Septième Sceau ?",
-    "answer": "Ingmar Bergman",
-    "category": "Arts & Culture",
-    "difficulty": "difficile"
   },
   {
     "question": "Quel écrivain français a écrit Cyrano de Bergerac ?",
@@ -418,12 +376,6 @@
     "answer": "Sancho Panza",
     "category": "Arts & Culture",
     "difficulty": "moyen"
-  },
-  {
-    "question": "Quel réalisateur français a créé le personnage de Fantômas au cinéma dans les années 1960 ?",
-    "answer": "André Hunebelle",
-    "category": "Arts & Culture",
-    "difficulty": "difficile"
   },
   {
     "question": "Quel écrivain italien a écrit La Divine Comédie ?",
@@ -460,12 +412,6 @@
     "answer": "Jan van Eyck",
     "category": "Arts & Culture",
     "difficulty": "difficile"
-  },
-  {
-    "question": "Quel écrivain britannique a créé le magicien Harry Potter ?",
-    "answer": "J.K. Rowling",
-    "category": "Arts & Culture",
-    "difficulty": "facile"
   },
   {
     "question": "Quel écrivain colombien a écrit Cent ans de solitude ?",
@@ -546,12 +492,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quel réalisateur français a réalisé La Grande Illusion, film sur la Première Guerre mondiale ?",
-    "answer": "Jean Renoir",
-    "category": "Arts & Culture",
-    "difficulty": "difficile"
-  },
-  {
     "question": "Quel est le titre de la vaste série romanesque de Balzac regroupant la plupart de ses œuvres ?",
     "answer": "La Comédie humaine",
     "category": "Arts & Culture",
@@ -568,12 +508,6 @@
     "answer": "Un amphithéâtre",
     "category": "Arts & Culture",
     "difficulty": "facile"
-  },
-  {
-    "question": "Quel réalisateur français a créé Les Quatre Cents Coups, film emblématique de la Nouvelle Vague ?",
-    "answer": "François Truffaut",
-    "category": "Arts & Culture",
-    "difficulty": "moyen"
   },
   {
     "question": "Quel écrivain britannique a écrit Alice au pays des merveilles ?",

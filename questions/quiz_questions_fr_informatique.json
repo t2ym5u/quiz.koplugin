@@ -1,7 +1,7 @@
 [
 {
-"question": "Quel est le nom du fondateur de Microsoft ?",
-"answer": "Bill Gates",
+"question": "Combien de bits compte un octet ?",
+"answer": "8",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -12,8 +12,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel réseau social a été fondé par Mark Zuckerberg en 2004 ?",
-"answer": "Facebook",
+"question": "Quel système de numération n'utilise que les chiffres 0 et 1 ?",
+"answer": "Le binaire",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -24,8 +24,8 @@
 "difficulty": "facile"
 },
 {
-"question": "Quelle entreprise a créé le moteur de recherche Google ?",
-"answer": "Google Inc.",
+"question": "Comment appelle-t-on un courriel indésirable envoyé en masse ?",
+"answer": "Un spam (pourriel)",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -48,8 +48,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du navigateur web développé par Google ?",
-"answer": "Chrome",
+"question": "Comment appelle-t-on un faux message destiné à voler des mots de passe ?",
+"answer": "L'hameçonnage (phishing)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -60,14 +60,14 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quelle entreprise fabrique les processeurs Core i7 ?",
-"answer": "Intel",
+"question": "Comment appelle-t-on la copie de ses fichiers faite pour ne pas les perdre ?",
+"answer": "Une sauvegarde",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom de l'assistant vocal d'Apple ?",
-"answer": "Siri",
+"question": "Quel symbole sépare le nom d'utilisateur du domaine dans une adresse électronique ?",
+"answer": "L'arobase (@)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -84,14 +84,14 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel réseau social est symbolisé par un petit oiseau bleu à l'origine ?",
-"answer": "Twitter",
+"question": "Comment appelle-t-on le plus petit point d'une image numérique ?",
+"answer": "Le pixel",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom du fondateur d'Amazon ?",
-"answer": "Jeff Bezos",
+"question": "Que signifie le sigle GPS ?",
+"answer": "Global Positioning System",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -108,14 +108,14 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quelle entreprise a créé la console de jeux PlayStation ?",
-"answer": "Sony",
+"question": "Combien de valeurs différentes peut prendre un octet ?",
+"answer": "256",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom du système d'exploitation mobile développé par Google ?",
-"answer": "Android",
+"question": "Comment appelle-t-on un logiciel dont le code source est librement consultable et modifiable ?",
+"answer": "Un logiciel libre (open source)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -132,8 +132,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a créé le service de streaming Netflix ?",
-"answer": "Netflix Inc.",
+"question": "Quel réseau militaire américain de la fin des années 1960 est l'ancêtre d'Internet ?",
+"answer": "ARPANET",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -144,8 +144,8 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom du cofondateur d'Apple avec Steve Jobs ?",
-"answer": "Steve Wozniak",
+"question": "Quel mathématicien anglais a conçu au XIXe siècle la machine analytique ?",
+"answer": "Charles Babbage",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -156,20 +156,20 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom du service de messagerie électronique de Google ?",
-"answer": "Gmail",
+"question": "Comment appelle-t-on un programme malveillant qui se recopie en infectant d'autres fichiers ?",
+"answer": "Un virus",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "En quelle année a été fondée l'entreprise Apple ?",
-"answer": "1976",
+"question": "Comment appelle-t-on la page principale d'un site web ?",
+"answer": "La page d'accueil",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du fondateur de Tesla et SpaceX, aussi lié à Twitter/X ?",
-"answer": "Elon Musk",
+"question": "Comment appelle-t-on la petite image sur laquelle on clique pour lancer un programme ?",
+"answer": "Une icône",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -186,14 +186,14 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quelle entreprise a développé le logiciel de visioconférence Zoom ?",
-"answer": "Zoom Video Communications",
+"question": "Comment appelle-t-on un journal personnel publié sur Internet ?",
+"answer": "Un blog",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du navigateur web open source développé par Mozilla ?",
-"answer": "Firefox",
+"question": "Quelle touche du clavier permet d'écrire en majuscule tant qu'on la maintient ?",
+"answer": "La touche Maj (Shift)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -204,8 +204,8 @@
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom de la plateforme de partage de vidéos rachetée par Google en 2006 ?",
-"answer": "YouTube",
+"question": "Comment appelle-t-on le logiciel qui permet de consulter des pages web ?",
+"answer": "Un navigateur",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -216,8 +216,8 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom de l'entreprise qui a créé la carte graphique GeForce ?",
-"answer": "Nvidia",
+"question": "Comment appelle-t-on un logiciel qui détecte et supprime les virus ?",
+"answer": "Un antivirus",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -228,8 +228,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du chatbot conversationnel développé par OpenAI ?",
-"answer": "ChatGPT",
+"question": "Que signifie le sigle QR dans « code QR » ?",
+"answer": "Quick Response",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -240,8 +240,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du système d'exploitation utilisé sur les ordinateurs Apple ?",
-"answer": "macOS",
+"question": "Quelle unité de mesure informatique vaut environ mille octets ?",
+"answer": "Le kilo-octet",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -252,13 +252,13 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom du réseau social spécialisé dans le partage de photos, appartenant à Meta ?",
-"answer": "Instagram",
+"question": "Comment appelle-t-on la carte principale qui relie tous les composants d'un ordinateur ?",
+"answer": "La carte mère",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel inventeur est crédité de la création du premier microprocesseur commercial, l'Intel 4004 ?",
+"question": "Quel inventeur est crédité de la création du premier microprocesseur commercial, sorti en 1971 ?",
 "answer": "Federico Faggin",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
@@ -270,8 +270,8 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quelle entreprise a lancé l'iPhone en 2007 ?",
-"answer": "Apple",
+"question": "Comment appelle-t-on le stockage de fichiers sur des serveurs distants accessibles par Internet ?",
+"answer": "Le cloud (informatique en nuage)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -282,8 +282,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du service de stockage en ligne développé par Google ?",
-"answer": "Google Drive",
+"question": "Comment appelle-t-on une suite d'instructions précises permettant de résoudre un problème ?",
+"answer": "Un algorithme",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -300,8 +300,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a créé le réseau social LinkedIn ?",
-"answer": "LinkedIn Corporation",
+"question": "Comment appelle-t-on une erreur dans un programme informatique ?",
+"answer": "Un bogue (bug)",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -318,8 +318,8 @@
 "difficulty": "moyen"
 },
 {
-"question": "Quel est le nom de l'application de messagerie rachetée par Facebook en 2014 ?",
-"answer": "WhatsApp",
+"question": "Quel code de caractères sur 7 bits, créé en 1963, associe un nombre à chaque lettre ?",
+"answer": "ASCII",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -330,8 +330,8 @@
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom du fondateur de Wikipedia ?",
-"answer": "Jimmy Wales",
+"question": "Que signifie l'abréviation OS en informatique ?",
+"answer": "Operating System (système d'exploitation)",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -342,8 +342,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a créé le service de cloud computing AWS ?",
-"answer": "Amazon",
+"question": "Comment appelle-t-on l'adresse numérique qui identifie un appareil sur Internet ?",
+"answer": "L'adresse IP",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -354,20 +354,20 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du célèbre jeu vidéo de simulation de blocs créé par Markus Persson ?",
-"answer": "Minecraft",
+"question": "Comment appelle-t-on une attaque qui sature un site de requêtes pour le rendre inaccessible ?",
+"answer": "Une attaque par déni de service (DDoS)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom de code du premier ordinateur personnel d'Apple sorti en 1976 ?",
-"answer": "Apple I",
+"question": "Comment appelle-t-on la technique qui rend un message illisible sans la clé ?",
+"answer": "Le chiffrement",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom de l'entreprise qui édite le logiciel Photoshop ?",
-"answer": "Adobe",
+"question": "Quel équivalent français du mot « hashtag » est recommandé officiellement ?",
+"answer": "Le mot-dièse",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -378,8 +378,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du réseau social chinois de vidéos courtes très populaire mondialement ?",
-"answer": "TikTok",
+"question": "Comment appelle-t-on le petit fichier qu'un site dépose dans le navigateur pour reconnaître le visiteur ?",
+"answer": "Un cookie (témoin de connexion)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -402,8 +402,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a racheté le réseau social Instagram en 2012 ?",
-"answer": "Facebook (Meta)",
+"question": "Quelle machine allemande de la Seconde Guerre mondiale servait à chiffrer les messages militaires ?",
+"answer": "Enigma",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -420,14 +420,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du fondateur de Facebook ?",
-"answer": "Mark Zuckerberg",
+"question": "Dans quel centre britannique Alan Turing a-t-il travaillé au décryptage d'Enigma ?",
+"answer": "Bletchley Park",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom de l'entreprise japonaise qui a créé la console Nintendo Switch ?",
-"answer": "Nintendo",
+"question": "Quel ordinateur américain de 1945, pesant près de 30 tonnes, est l'un des premiers ordinateurs électroniques ?",
+"answer": "L'ENIAC",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -438,8 +438,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du logiciel de tableur développé par Microsoft ?",
-"answer": "Excel",
+"question": "Quelle loi empirique de 1965 prévoit le doublement régulier du nombre de transistors sur une puce ?",
+"answer": "La loi de Moore",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -456,14 +456,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a développé le langage de programmation C# ?",
-"answer": "Microsoft",
+"question": "Comment appelle-t-on la petite mémoire très rapide placée au plus près du processeur ?",
+"answer": "La mémoire cache",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du moteur de jeu vidéo développé par Epic Games ?",
-"answer": "Unreal Engine",
+"question": "Quel composant électronique, inventé en 1947, a remplacé les tubes à vide ?",
+"answer": "Le transistor",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -474,14 +474,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom de l'application de stockage cloud créée par Drew Houston ?",
-"answer": "Dropbox",
+"question": "Comment appelle-t-on la transformation d'un document papier en fichier informatique ?",
+"answer": "La numérisation",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du fondateur de l'entreprise Alibaba ?",
-"answer": "Jack Ma",
+"question": "Quel mot, créé au Québec, désigne en français le courrier électronique ?",
+"answer": "Le courriel",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -492,14 +492,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du navire amiral des jeux vidéo de course développé par Nintendo avec Mario ?",
-"answer": "Mario Kart",
+"question": "Dans quelle unité exprime-t-on la fréquence d'horloge d'un processeur ?",
+"answer": "Le hertz (gigahertz)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom du fondateur de SpaceX qui a aussi dirigé Twitter, renommé X ?",
-"answer": "Elon Musk",
+"question": "Comment appelle-t-on un programme capable de converser avec un humain par écrit ?",
+"answer": "Un agent conversationnel (chatbot)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -510,14 +510,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du service de streaming musical fondé en Suède en 2006 ?",
-"answer": "Spotify",
+"question": "Que signifie le sigle CSS, utilisé pour la mise en forme des pages web ?",
+"answer": "Cascading Style Sheets",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quel est le nom du framework JavaScript développé par Facebook pour créer des interfaces utilisateur ?",
-"answer": "React",
+"question": "Comment appelle-t-on la réduction de la taille d'un fichier par un codage plus compact ?",
+"answer": "La compression",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
@@ -528,14 +528,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom de l'ordinateur portable emblématique fabriqué par Apple ?",
-"answer": "MacBook",
+"question": "Comment appelle-t-on le réseau mondial de pages reliées par des liens hypertextes ?",
+"answer": "Le World Wide Web (la Toile)",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
 {
-"question": "Quelle entreprise a créé le système d'exploitation Windows ?",
-"answer": "Microsoft",
+"question": "Comment appelle-t-on la partie d'un logiciel avec laquelle l'utilisateur interagit à l'écran ?",
+"answer": "L'interface utilisateur",
 "category": "Informatique & Internet",
 "difficulty": "facile"
 },
@@ -552,8 +552,8 @@
 "difficulty": "facile"
 },
 {
-"question": "Quel ingénieur a cofondé Microsoft avec Bill Gates ?",
-"answer": "Paul Allen",
+"question": "Quel mathématicien britannique a créé l'algèbre logique à la base des circuits informatiques ?",
+"answer": "George Boole",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -564,14 +564,14 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom de l'appareil portable d'Apple lancé en 2001 pour écouter de la musique ?",
-"answer": "iPod",
+"question": "Quel ingénieur allemand a construit en 1941 le Z3, l'un des premiers ordinateurs programmables ?",
+"answer": "Konrad Zuse",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
 {
-"question": "Quelle entreprise développe le logiciel de conception 3D Blender comme projet open source ?",
-"answer": "Blender Foundation",
+"question": "Quel savant français a inventé à 19 ans, en 1642, une machine à calculer mécanique ?",
+"answer": "Blaise Pascal",
 "category": "Informatique & Internet",
 "difficulty": "difficile"
 },
@@ -582,8 +582,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quel est le nom du jeu vidéo multijoueur en ligne créé par Riot Games, abrégé LoL ?",
-"answer": "League of Legends",
+"question": "Comment appelle-t-on un réseau privé réservé aux membres d'une organisation ?",
+"answer": "Un intranet",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 },
@@ -594,8 +594,8 @@
 "difficulty": "difficile"
 },
 {
-"question": "Quelle entreprise a créé la plateforme de jeux vidéo Steam ?",
-"answer": "Valve",
+"question": "Comment appelle-t-on la quantité de données qu'une connexion peut transmettre par seconde ?",
+"answer": "Le débit (bande passante)",
 "category": "Informatique & Internet",
 "difficulty": "moyen"
 }

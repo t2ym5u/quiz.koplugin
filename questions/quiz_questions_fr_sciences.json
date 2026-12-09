@@ -84,12 +84,6 @@
     "difficulty": "facile"
   },
   {
-    "question": "Quel ingénieur américain a cofondé Microsoft avec Bill Gates ?",
-    "answer": "Paul Allen",
-    "category": "Sciences & Technologie",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel est le nom de la plus proche étoile de la Terre après le Soleil ?",
     "answer": "Proxima du Centaure",
     "category": "Sciences & Technologie",
@@ -234,12 +228,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quel est le nom du premier ordinateur personnel commercialisé par Apple ?",
-    "answer": "Apple I",
-    "category": "Sciences & Technologie",
-    "difficulty": "difficile"
-  },
-  {
     "question": "Quel savant italien a amélioré la lunette astronomique et confirmé le modèle héliocentrique ?",
     "answer": "Galilée",
     "category": "Sciences & Technologie",
@@ -334,12 +322,6 @@
     "answer": "Le fer",
     "category": "Sciences & Technologie",
     "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle entreprise a lancé le premier iPhone en 2007 ?",
-    "answer": "Apple",
-    "category": "Sciences & Technologie",
-    "difficulty": "facile"
   },
   {
     "question": "Quel mathématicien perse est à l'origine du mot « algorithme » ?",

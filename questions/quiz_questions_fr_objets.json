@@ -42,12 +42,6 @@
     "difficulty": "facile"
   },
   {
-    "question": "Quelle entreprise suédoise a popularisé le meuble en kit à monter soi-même ?",
-    "answer": "Ikea",
-    "category": "Objets du quotidien",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel roi de France aurait popularisé l'usage de la fourchette à la cour ?",
     "answer": "Henri III",
     "category": "Objets du quotidien",
@@ -144,12 +138,6 @@
     "difficulty": "facile"
   },
   {
-    "question": "Quelle entreprise américaine a lancé le premier Post-it en 1980 ?",
-    "answer": "3M",
-    "category": "Objets du quotidien",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel objet de bureau sert à agrafer plusieurs feuilles ensemble ?",
     "answer": "Agrafeuse",
     "category": "Objets du quotidien",
@@ -210,12 +198,6 @@
     "difficulty": "moyen"
   },
   {
-    "question": "Quelle entreprise finlandaise, aujourd'hui connue pour les téléphones, fabriquait à l'origine du papier et des bottes en caoutchouc ?",
-    "answer": "Nokia",
-    "category": "Objets du quotidien",
-    "difficulty": "moyen"
-  },
-  {
     "question": "Quel objet, muni d'un manche et de poils, sert à se brosser les dents ?",
     "answer": "Brosse à dents",
     "category": "Objets du quotidien",
@@ -254,12 +236,6 @@
   {
     "question": "Comment nomme-t-on l'objet en tissu ou en éponge servant à se laver le corps ?",
     "answer": "Gant de toilette",
-    "category": "Objets du quotidien",
-    "difficulty": "moyen"
-  },
-  {
-    "question": "Quelle marque américaine a créé le premier rasoir jetable à lames interchangeables au début du XXe siècle ?",
-    "answer": "Gillette",
     "category": "Objets du quotidien",
     "difficulty": "moyen"
   },
@@ -325,7 +301,7 @@
   },
   {
     "question": "Comment appelle-t-on le récipient isolant qui garde les boissons chaudes ou froides longtemps ?",
-    "answer": "Thermos",
+    "answer": "Une bouteille isotherme",
     "category": "Objets du quotidien",
     "difficulty": "facile"
   },
@@ -552,7 +528,7 @@
     "difficulty": "difficile"
   },
   {
-    "question": "Quel Américain a inventé le premier appareil photo portable Kodak en 1888 ?",
+    "question": "Quel Américain a lancé en 1888 le premier appareil photo portable à pellicule en rouleau ?",
     "answer": "George Eastman",
     "category": "Objets du quotidien",
     "difficulty": "moyen"
